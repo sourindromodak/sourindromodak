@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Sourindro Kumar Modak 👋
 
-<!--
-**sourindromodak/sourindromodak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm passionate about transforming data into meaningful insights through analysis and visualization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 Skills
+- Python
+- SQL
+- Power BI
+- Microsoft Excel
+- Oracle Cloud Infrastructure (OCI)
+
+### 📚 Currently Learning
+- Advanced SQL
+- Power BI Dashboard Development
+- Snowflake
+- Data Analytics Projects
+
+### 📜 Certifications
+- Oracle Cloud Infrastructure 2023 Certified Foundations Associate
+
+### 🎯 Career Goal
+To become a Data Analyst and build impactful data-driven solutions.
+
+### 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/sourindromdk/
+- Email: sourindrok@gmail.com
